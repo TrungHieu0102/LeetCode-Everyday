@@ -4,7 +4,10 @@ using System.Text;
 
 namespace LeetCode_Everyday.SlidingWindow
 {
-    public class Solution
+    public class HardType
     {
+        #region 76 - Minimum Window Substring
+
+        #endregion
     }
 }
